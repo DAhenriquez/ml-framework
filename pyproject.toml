@@ -1,0 +1,9 @@
+# Configuración de herramientas de calidad de código.
+# El formateo del repositorio con estas reglas va en un commit aparte, antes de la entrega.
+
+[tool.ruff]
+line-length = 100
+target-version = "py314"
+
+[tool.pylint.format]
+max-line-length = 100

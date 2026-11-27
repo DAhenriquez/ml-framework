@@ -1,0 +1,6 @@
+# Dependencias de desarrollo (pruebas, análisis estático y formateo).
+# Versiones fijadas con Python 3.14.7, igual que requirements.txt.
+-r requirements.txt
+pylint==4.1.4
+pytest==9.2.0
+ruff==0.17.6
